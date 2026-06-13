@@ -1,0 +1,6 @@
+{
+  "name": "Anime",
+  "description": "Um aplicativo moderno e limpo para explorar e assistir seus animes favoritos com uma interface azul e branca baseada no Material 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
